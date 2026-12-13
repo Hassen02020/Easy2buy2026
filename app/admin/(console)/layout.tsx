@@ -9,8 +9,6 @@ const NAV = [
   { label: "Brands", href: "/admin/brands" },
   { label: "Inventory", href: "/admin/inventory" },
   { label: "Customers", href: "/admin/customers" },
-  { label: "Pets", href: "/admin/pets" },
-  { label: "Subscriptions", href: "/admin/subscriptions" },
   { label: "Coupons", href: "/admin/coupons" },
   { label: "Reviews", href: "/admin/reviews" },
   { label: "Analytics", href: "/admin/analytics" },
@@ -22,7 +20,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
     <div className="flex min-h-screen bg-ink-50">
       <aside className="hidden w-56 shrink-0 flex-col border-r border-ink-100 bg-white p-4 lg:flex">
         <Link href="/admin/dashboard" className="mb-6 px-2 font-display text-lg font-bold text-forest">
-          PETORA Admin
+          Easy2Buy Admin
         </Link>
         <nav className="flex flex-col gap-1">
           {NAV.map((item) => (

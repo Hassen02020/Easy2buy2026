@@ -2,13 +2,11 @@ import type { MetadataRoute } from "next"
 import { createClient } from "@/lib/supabase/server"
 import { BLOG_POSTS } from "@/lib/blog-data"
 
-const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://petora.com"
+const siteUrl = process.env.NEXT_PUBLIC_SITE_URL ?? "https://easy2buy.tn"
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: siteUrl, changeFrequency: "daily", priority: 1 },
-    { url: `${siteUrl}/dogs`, changeFrequency: "daily", priority: 0.9 },
-    { url: `${siteUrl}/cats`, changeFrequency: "daily", priority: 0.9 },
     { url: `${siteUrl}/deals`, changeFrequency: "daily", priority: 0.8 },
     { url: `${siteUrl}/brands`, changeFrequency: "weekly", priority: 0.6 },
     { url: `${siteUrl}/blog`, changeFrequency: "weekly", priority: 0.6 },

@@ -2,7 +2,7 @@ import Link from "next/link"
 import type { Metadata } from "next"
 import { getBrands } from "@/lib/data/catalog"
 
-export const metadata: Metadata = { title: "Brands", description: "Shop pet food and supply brands carried by PETORA." }
+export const metadata: Metadata = { title: "Marques", description: "Les marques disponibles sur Easy2Buy." }
 
 export default async function BrandsPage() {
   const brands = await getBrands(100)

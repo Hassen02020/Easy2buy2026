@@ -2,31 +2,24 @@ import Link from "next/link"
 
 const COLUMNS = [
   {
-    title: "Shop",
+    title: "Boutique",
     links: [
-      { label: "Dog Food", href: "/category/dog-food" },
-      { label: "Cat Food", href: "/category/cat-food" },
-      { label: "Treats", href: "/category/treats" },
-      { label: "Toys", href: "/category/toys" },
-      { label: "Deals", href: "/deals" },
+      { label: "Packs", href: "/deals" },
+      { label: "Rechercher", href: "/search" },
+      { label: "Marques", href: "/brands" },
     ],
   },
   {
-    title: "Petora",
+    title: "Easy2Buy",
     links: [
-      { label: "About Us", href: "/about" },
-      { label: "Autoship", href: "/subscribe" },
       { label: "Blog", href: "/blog" },
-      { label: "Brands", href: "/brands" },
+      { label: "Marques", href: "/brands" },
     ],
   },
   {
-    title: "Support",
+    title: "Aide",
     links: [
-      { label: "Help Center", href: "/help" },
-      { label: "Shipping & Returns", href: "/help/shipping" },
-      { label: "Track Order", href: "/account/orders" },
-      { label: "Contact Us", href: "/help/contact" },
+      { label: "Suivre ma commande", href: "/account/orders" },
     ],
   },
 ]
@@ -36,9 +29,9 @@ export function Footer() {
     <footer className="mt-16 border-t border-ink-100 bg-forest-900 text-white">
       <div className="container grid grid-cols-2 gap-8 py-12 md:grid-cols-5">
         <div className="col-span-2">
-          <span className="font-display text-2xl font-bold">PETORA</span>
+          <span className="font-display text-2xl font-bold">Easy2Buy</span>
           <p className="mt-3 max-w-xs text-sm text-ink-200">
-            Better care. Happier pets. Premium food, treats and everyday essentials for the pets you love.
+            Des produits utiles, des packs pratiques et des prix accessibles pour tous les âges.
           </p>
         </div>
         {COLUMNS.map((col) => (
@@ -58,10 +51,10 @@ export function Footer() {
       </div>
       <div className="border-t border-white/10 py-6">
         <div className="container flex flex-col items-center justify-between gap-3 text-xs text-ink-300 sm:flex-row">
-          <span>&copy; {new Date().getFullYear()} PETORA. All rights reserved.</span>
+          <span>&copy; {new Date().getFullYear()} Easy2Buy. Tous droits réservés.</span>
           <div className="flex gap-4">
-            <Link href="/legal/privacy" className="hover:text-white">Privacy Policy</Link>
-            <Link href="/legal/terms" className="hover:text-white">Terms of Service</Link>
+            <Link href="/legal/privacy" className="hover:text-white">Confidentialité</Link>
+            <Link href="/legal/terms" className="hover:text-white">Conditions générales</Link>
           </div>
         </div>
       </div>

@@ -4,13 +4,13 @@ import { BLOG_POSTS } from "@/lib/blog-data"
 
 export const metadata: Metadata = {
   title: "Blog",
-  description: "Pet food and care guides from PETORA — buying guides, feeding schedules, and product picks.",
+  description: "Guides d'achat et conseils pratiques Easy2Buy.",
 }
 
 export default function BlogIndexPage() {
   return (
     <div className="container py-10">
-      <h1 className="font-display text-2xl font-bold text-ink sm:text-3xl">PETORA Blog</h1>
+      <h1 className="font-display text-2xl font-bold text-ink sm:text-3xl">Blog Easy2Buy</h1>
       <p className="mt-2 text-sm text-ink-500">Buying guides and care tips for dog and cat owners.</p>
 
       <div className="mt-8 grid gap-6 sm:grid-cols-2">

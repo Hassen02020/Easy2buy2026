@@ -4,9 +4,9 @@ import { test, expect } from "@playwright/test"
 // data, so they only assert page shell, routing and auth gating.
 // See e2e/purchase-flow.spec.ts for the tests that need seeded data.
 
-test("homepage renders the PETORA shell", async ({ page }) => {
+test("homepage renders the Easy2Buy shell", async ({ page }) => {
   await page.goto("/")
-  await expect(page.getByRole("link", { name: "PETORA" }).first()).toBeVisible()
+  await expect(page.getByRole("link", { name: "Easy2Buy" }).first()).toBeVisible()
   await expect(page.getByRole("heading", { name: /better care/i })).toBeVisible()
 })
 
@@ -22,7 +22,7 @@ test("signup page renders", async ({ page }) => {
 
 test("admin login is a standalone page (no dashboard chrome)", async ({ page }) => {
   await page.goto("/admin/login")
-  await expect(page.getByText("PETORA Admin")).toBeVisible()
+  await expect(page.getByText("Easy2Buy Admin")).toBeVisible()
   await expect(page.getByRole("link", { name: "Dashboard" })).toHaveCount(0)
 })
 
@@ -48,7 +48,7 @@ test("unknown product slug 404s", async ({ page }) => {
 
 test("blog index and a post render", async ({ page }) => {
   await page.goto("/blog")
-  await expect(page.getByRole("heading", { name: "PETORA Blog" })).toBeVisible()
+  await expect(page.getByRole("heading", { name: "Blog Easy2Buy" })).toBeVisible()
   await page.getByRole("link", { name: /best dog food/i }).click()
   await expect(page.getByRole("heading", { level: 1 })).toBeVisible()
 })

@@ -5,8 +5,6 @@ import { signOutAction } from "@/lib/actions/auth"
 const NAV = [
   { label: "Overview", href: "/account" },
   { label: "Orders", href: "/account/orders" },
-  { label: "My Pets", href: "/account/pets" },
-  { label: "Autoship", href: "/account/subscriptions" },
   { label: "Wishlist", href: "/account/wishlist" },
   { label: "Addresses", href: "/account/addresses" },
   { label: "Profile", href: "/account/profile" },

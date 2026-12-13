@@ -19,7 +19,7 @@ export default async function AccountOverviewPage() {
         Welcome back{profile?.full_name ? `, ${profile.full_name}` : ""}
       </h1>
       <p className="mt-2 text-sm text-ink-500">
-        Manage your orders, pets, Autoship subscriptions, and account details from here.
+        Gérez vos commandes et les informations de votre compte.
       </p>
     </div>
   )

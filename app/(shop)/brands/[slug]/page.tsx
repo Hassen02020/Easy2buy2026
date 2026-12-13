@@ -11,7 +11,7 @@ export async function generateMetadata({
   const { slug } = await params
   const brand = await getBrandBySlug(slug)
   if (!brand) return {}
-  return { title: brand.name, description: `Shop ${brand.name} at PETORA.` }
+  return { title: brand.name, description: `Découvrez ${brand.name} sur Easy2Buy.` }
 }
 
 export default async function BrandPage({ params }: { params: Promise<{ slug: string }> }) {

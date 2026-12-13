@@ -124,7 +124,7 @@ export async function getApprovedReviews(productId: string, limit = 10): Promise
       body: r.body,
       isVerifiedPurchase: r.is_verified_purchase,
       createdAt: r.created_at,
-      authorName: (Array.isArray(r.profiles) ? r.profiles[0]?.full_name : r.profiles?.full_name) ?? "PETORA Customer",
+      authorName: (Array.isArray(r.profiles) ? r.profiles[0]?.full_name : r.profiles?.full_name) ?? "Client Easy2Buy",
     }))
   }, [])
 }

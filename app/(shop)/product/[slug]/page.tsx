@@ -59,7 +59,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     review: reviews.slice(0, 5).map((r) => ({
       "@type": "Review",
       reviewRating: { "@type": "Rating", ratingValue: r.rating },
-      author: { "@type": "Person", name: r.authorName ?? "PETORA Customer" },
+      author: { "@type": "Person", name: r.authorName ?? "Client Easy2Buy" },
       reviewBody: r.body ?? undefined,
     })),
     offers: {
