@@ -6,13 +6,9 @@ import { Search, User, Heart, ShoppingBag, Menu, X, HelpCircle } from "lucide-re
 import { cn } from "@/lib/utils"
 
 const NAV_LINKS = [
-  { label: "Dogs", href: "/dogs" },
-  { label: "Cats", href: "/cats" },
-  { label: "Food", href: "/category/dog-food" },
-  { label: "Treats", href: "/category/treats" },
-  { label: "Supplies", href: "/category/accessories" },
-  { label: "Brands", href: "/brands" },
-  { label: "Deals", href: "/deals" },
+  { label: "Packs", href: "/deals" },
+  { label: "Rechercher", href: "/search" },
+  { label: "Marques", href: "/brands" },
 ]
 
 export function Header({ cartCount = 0 }: { cartCount?: number }) {
@@ -24,14 +20,14 @@ export function Header({ cartCount = 0 }: { cartCount?: number }) {
         <button
           type="button"
           className="-ml-2 flex h-10 w-10 items-center justify-center rounded-full text-ink lg:hidden"
-          aria-label="Open menu"
+          aria-label="Ouvrir le menu"
           onClick={() => setMenuOpen((v) => !v)}
         >
           {menuOpen ? <X size={22} /> : <Menu size={22} />}
         </button>
 
         <Link href="/" className="font-display text-2xl font-bold tracking-tight text-forest">
-          PETORA
+          Easy2Buy
         </Link>
 
         <nav className="ml-6 hidden items-center gap-6 lg:flex">
@@ -52,26 +48,26 @@ export function Header({ cartCount = 0 }: { cartCount?: number }) {
             <input
               type="search"
               name="q"
-              placeholder="Search food, treats, toys..."
+              placeholder="Rechercher un produit ou un pack..."
               className="h-10 w-full rounded-full border border-ink-200 bg-white pl-9 pr-4 text-sm placeholder:text-ink-400 focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/20"
             />
           </div>
         </form>
 
         <div className={cn("flex items-center gap-1", "md:ml-auto lg:ml-0")}>
-          <Link href="/search" className="flex h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50 md:hidden" aria-label="Search">
+          <Link href="/search" className="flex h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50 md:hidden" aria-label="Rechercher">
             <Search size={20} />
           </Link>
-          <Link href="/help" className="hidden h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50 sm:flex" aria-label="Help">
+          <Link href="/help" className="hidden h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50 sm:flex" aria-label="Aide">
             <HelpCircle size={20} />
           </Link>
-          <Link href="/account" className="flex h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50" aria-label="Account">
+          <Link href="/account" className="flex h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50" aria-label="Compte">
             <User size={20} />
           </Link>
-          <Link href="/account/wishlist" className="hidden h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50 sm:flex" aria-label="Wishlist">
+          <Link href="/account/wishlist" className="hidden h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50 sm:flex" aria-label="Favoris">
             <Heart size={20} />
           </Link>
-          <Link href="/cart" className="relative flex h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50" aria-label="Cart">
+          <Link href="/cart" className="relative flex h-10 w-10 items-center justify-center rounded-full text-ink-600 hover:bg-ink-50" aria-label="Panier">
             <ShoppingBag size={20} />
             {cartCount > 0 && (
               <span className="absolute right-0 top-0 flex h-4 min-w-4 items-center justify-center rounded-full bg-coral px-1 text-[10px] font-semibold text-white">

@@ -11,7 +11,7 @@ export async function generateMetadata({
   const { slug } = await params
   const category = await getCategoryBySlug(slug)
   if (!category) return {}
-  return { title: category.name, description: `Shop ${category.name.toLowerCase()} at PETORA.` }
+  return { title: category.name, description: `Découvrez ${category.name.toLowerCase()} sur Easy2Buy.` }
 }
 
 export default async function CategoryPage({ params }: { params: Promise<{ slug: string }> }) {

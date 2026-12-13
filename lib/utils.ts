@@ -5,8 +5,14 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
-export function formatPrice(cents: number, currency = "USD") {
-  return new Intl.NumberFormat("en-US", { style: "currency", currency }).format(cents / 100)
+// Les montants sont stockés en centièmes de dinar (19,90 TND = 1990). Affichage à 2 décimales.
+export function formatPrice(cents: number, currency = "TND") {
+  return new Intl.NumberFormat("fr-TN", {
+    style: "currency",
+    currency,
+    minimumFractionDigits: 2,
+    maximumFractionDigits: 2,
+  }).format(cents / 100)
 }
 
 export function slugify(input: string) {

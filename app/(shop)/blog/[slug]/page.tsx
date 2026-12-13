@@ -30,8 +30,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     headline: post.title,
     description: post.excerpt,
     datePublished: post.publishedAt,
-    author: { "@type": "Organization", name: "PETORA" },
-    publisher: { "@type": "Organization", name: "PETORA" },
+    author: { "@type": "Organization", name: "Easy2Buy" },
+    publisher: { "@type": "Organization", name: "Easy2Buy" },
   }
 
   return (
